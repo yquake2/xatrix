@@ -1,3 +1,15 @@
+The Reckoning 2.17 to 2.18:
+- Fix "Data CD not retrieved" message appearing in Inner Compound even
+  after picking it up. (by BjossiAlfreds)
+- Restore the Phalanx to the out-of-ammo weapon fallback, at lowest
+  priority. (by Niehztog)
+- Brain, Chick, Flipper, Infantry and Parasite now use all available
+  sounds. These sounds where shipped with the game and even precached
+  but not used. (by BjossiAlfreds)
+- Type safety for the savegame system. (by BjossiAlfreds)
+- A lot of smaller bug fixes, code cleanups and robustness improvements.
+  (by 0lvin, BjossiAlfreds and David Carlier)
+
 The Reckoning 2.16 to 2.17:
 - Several improvements to the build system, most notably separate dirs
   for debug and release builds. (by BjossiAlfreds)
