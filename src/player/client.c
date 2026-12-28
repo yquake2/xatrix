@@ -1138,11 +1138,11 @@ SelectSpawnPoint(const edict_t *ent, vec3_t origin, vec3_t angles)
 
 		if (Q_stricmp(spot->classname, "info_player_start") == 0 && index != 0)
 		{
+			edict_t *coopspot = NULL;
 			int counter = 0;
 
 			while (counter < 3)
 			{
-				edict_t *coopspot = NULL;
 				float dist;
 				vec3_t d;
 
